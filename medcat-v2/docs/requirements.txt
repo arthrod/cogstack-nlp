@@ -69,7 +69,7 @@ fsspec==2024.12.0
 PyYAML==6.0.2
 psutil==6.1.1
 safetensors==0.5.2
-torch==2.5.1
+torch==2.12.0
 networkx==3.4.2
 sympy==1.13.1
 mpmath==1.3.0
